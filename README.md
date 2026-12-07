@@ -24,4 +24,4 @@ One row per unordered group pair and trait, with sample sizes (`n1`, `n2`), obse
 If you use this script, please cite both:
 
 - Isler, M. L., P. R. Isler, and B. M. Whitney (1998). Use of vocalizations to establish species limits in antbirds (Passeriformes: Thamnophilidae). *The Auk* 115:577–590. https://doi.org/10.2307/4089407
-- Lima, R. D. Pairwise trait diagnosability in R. https://github.com/rafdlima/Isler_diagnosability_function.
+- Lima, R. D. (2026). Pairwise trait diagnosability in R. https://github.com/rafdlima/Isler_diagnosability_function.
